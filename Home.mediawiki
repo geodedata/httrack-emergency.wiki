@@ -1,0 +1,27 @@
+Welcome to the httrack-emergency wiki!
+
+[[Overview]]
+HTTrack overview and features
+
+[[FAQ & Troubleshooting]]
+Frequently asked questions about HTTrack, and troubleshooting
+
+How to Use
+* [[WinHTTrack/WebHTTrack (GUI version for Windows or Linux/Unix)]]
+** HTTrack GUI documentation, with step-by-step example, for the Windows release (WinHTTrack) and the Linux/Unix relese (WebHTTrack)
+* [[HTTrack Users Guide By Fred Cohen]]
+** A tutorial that describes all command-line options, for Linux and Windows users
+* [[Developer/Programming]]
+** How to use HTTrack in batch files, and how to use the library
+
+[[How not to Use]]
+What you mustn't do : bandwidth abuse, and other bad behaviours
+
+[[License]]
+The HTTrack license agreement
+
+[[Release Changes]]
+New features and bug fixes are listed here
+
+[[About this program]]
+How to reach us for comments, bug report and anything else, information about this project
